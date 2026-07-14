@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="MathNetHelper.Tests/MathNetHelper.Tests.csproj" />
+  <Project Path="MathNetHelper/MathNetHelper.csproj" />
+</Solution>
